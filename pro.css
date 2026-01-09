@@ -1,0 +1,102 @@
+*body{
+    max-width: 1600px;
+    
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px auto;
+    margin:15px auto;
+
+}
+.btn{
+    color: white;
+    background-color: green;
+    border-radius: 4px;
+    height: 40px;
+}
+.btn2{
+    border-radius: 20px;
+    background-color: white;
+    color: green;
+    text-align: center;
+    height: 35px;
+}
+.btn3{
+    height:35px ;
+}
+.nav-item{
+    display:flex;
+    text-decoration: none;
+    gap: 16px;
+}
+nav li{
+    list-style: none;
+}
+nav li a{
+    text-decoration: none;
+}
+.banner{
+    flex-direction: column;
+    width: 1600px;
+    height: 674px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url("./images/hero-bg.png")
+}
+h11,p1{
+    color: white;
+}
+#h12{
+    color: green;
+}
+#test{
+    color:black;
+}
+.content{
+    display: flex;
+    width: 1600px;
+    height: 450px;
+    background-color:beige;
+    margin: 80px auto;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    padding-top: 100px;
+}
+.icon{
+    width: 20px;
+    height: 20px;
+    margin-right: 8px;
+}
+.container{
+    display: flex;
+    gap: 50px;
+    align-items: center;
+    text-align: center;
+
+}
+.section3{
+    text-align:center ;
+    justify-content: baseline;
+}
+#h13{
+    text-align: center;
+}
+.p2{
+    text-align: center;
+}
+.brain{ 
+    display: flex;
+    border: 1px solid bisque;
+    gap: 20px;
+    padding-top: 150px;
+    height: 400px;
+}
+.brain img{
+    height:400px ;
+    width: 700px;
+}
+
