@@ -46,7 +46,10 @@ nav li a{
     align-items: center;
     background-image: url("./images/hero-bg.png")
 }
-h11,p1{
+#h11{
+    color: white;
+}
+#p1{
     color: white;
 }
 #h12{
